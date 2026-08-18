@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+openpyxl
+pdfplumber
+plotly
+scikit-learn
+scipy
+reportlab
